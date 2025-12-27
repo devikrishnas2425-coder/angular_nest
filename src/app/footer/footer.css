@@ -1,0 +1,40 @@
+.footer {
+  background-color: #0b1c2d;
+  color: #fff;
+  padding: 50px 0 20px;
+}
+
+.footer h5 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer p, .footer-links a {
+  font-size: 14px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer hr {
+  border-color: rgba(255,255,255,0.1);
+  margin: 30px 0 15px;
+}
+
+.footer .copy {
+  font-size: 13px;
+  color: #aaa;
+  text-align: center;
+}

@@ -1,0 +1,65 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.custom-navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo + Tagline */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-left .logo {
+  height: 35px;
+}
+
+.navbar-left .tagline {
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+/* Navbar Buttons */
+.navbar-right {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar-right .btn-contact {
+  display: inline-block;
+  background-color: #1f2d50;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.navbar-right .btn-contact:hover {
+  background-color: #007bff;
+  transform: scale(1.05);
+}
